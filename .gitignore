@@ -1,0 +1,10 @@
+# Secrets - không commit lên git
+.env
+
+# Docker volumes (nếu mount thư mục cục bộ thay vì named volumes)
+postgres_data/
+mongo_data/
+
+# OS
+.DS_Store
+Thumbs.db
